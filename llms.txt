@@ -1,0 +1,19 @@
+# fieldservice-monthly-spend-cap
+
+> A typed Python field-service workflow that enforces a monthly Infrai hard cap before photo review.
+
+## What this repository proves
+
+User outcome: A compact typed decision boundary that blocks monthly overspend before AI photo review.
+Use case: field-service spend control
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: account.budget.set, account.budget.get, ai_compat.chat
+Runnable entry points: see README.md
+Verification sources: `tests/test_fieldservice_spend.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
